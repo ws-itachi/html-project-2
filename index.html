@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Saffron Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("ms-theme");
+      if (saved) document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar" id="home">
+    <nav class="navbar">
+      <a class="brand" href="#home">Maison <span>Saffron</span></a>
+      <ul class="nav-links">
+        <li><a href="#appetizers">Appetizers</a></li>
+        <li><a href="#mains">Main Courses</a></li>
+        <li><a href="#desserts">Desserts</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">&#9790;</button></li>
+        <li><a href="contact.html" class="nav-btn">Book a table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="masthead">
+    <p class="eyebrow">Fine dining since 2012</p>
+    <h1>Our Menu</h1>
+    <p class="tagline">A seasonal selection inspired by the flavours of the Atlas mountains.</p>
+  </section>
+
+  <main class="menu">
+    <section class="course" id="appetizers">
+      <div class="course-head">
+        <h2>Appetizers</h2>
+        <p>To begin — light, fragrant and made fresh each morning.</p>
+      </div>
+      <ul>
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-soup">
+            <span class="dish-main">
+              <span class="item">Saffron Soup</span>
+              <span class="desc">Velvety tomato and saffron bisque with toasted almonds.</span>
+            </span>
+            <span class="dish-right"><span class="price">$9</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-soup">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Saffron Soup" loading="lazy"
+                   src="images/saffron-soup.webp">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Tomato</li><li>Saffron</li><li>Cream</li><li>Toasted almonds</li><li>Olive oil</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-bruschetta">
+            <span class="dish-main">
+              <span class="item">Zaalouk Bruschetta</span>
+              <span class="desc">Smoky aubergine and tomato on grilled sourdough.</span>
+            </span>
+            <span class="dish-right"><span class="price">$11</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-bruschetta">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Zaalouk Bruschetta" loading="lazy"
+                   src="images/zaalouk-bruschetta.jpg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Aubergine</li><li>Tomato</li><li>Garlic</li><li>Sourdough</li><li>Coriander</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-briouats">
+            <span class="dish-main">
+              <span class="item">Herb Briouats</span>
+              <span class="desc">Crisp pastry parcels filled with cheese and fresh herbs.</span>
+            </span>
+            <span class="dish-right"><span class="price">$10</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-briouats">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Herb Briouats" loading="lazy"
+                   src="images/herb-briouats.jpeg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Filo pastry</li><li>Cheese</li><li>Parsley</li><li>Mint</li><li>Spices</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="course" id="mains">
+      <div class="course-head">
+        <h2>Main Courses</h2>
+        <p>Slow-cooked, charcoal-grilled and generously spiced.</p>
+      </div>
+      <ul>
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-tagine">
+            <span class="dish-main">
+              <span class="item">Lamb Tagine</span>
+              <span class="desc">Slow-cooked lamb with apricots, almonds and warm spices.</span>
+            </span>
+            <span class="dish-right"><span class="price">$24</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-tagine">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Lamb Tagine" loading="lazy"
+                   src="images/lamb-tagine.jpg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Lamb</li><li>Apricots</li><li>Almonds</li><li>Onion</li><li>Ras el hanout</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-bass">
+            <span class="dish-main">
+              <span class="item">Grilled Sea Bass</span>
+              <span class="desc">Whole sea bass with chermoula and roasted vegetables.</span>
+            </span>
+            <span class="dish-right"><span class="price">$26</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-bass">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Grilled Sea Bass" loading="lazy"
+                   src="images/grilled-sea-bass.jpg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Sea bass</li><li>Chermoula</li><li>Lemon</li><li>Garden vegetables</li><li>Olive oil</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-couscous">
+            <span class="dish-main">
+              <span class="item">Vegetable Couscous</span>
+              <span class="desc">Steamed couscous with seven seasonal vegetables and chickpeas.</span>
+            </span>
+            <span class="dish-right"><span class="price">$19</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-couscous">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Vegetable Couscous" loading="lazy"
+                   src="images/vegetable-couscous.webp">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Semolina</li><li>Carrot</li><li>Courgette</li><li>Chickpeas</li><li>Turnip</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="course" id="desserts">
+      <div class="course-head">
+        <h2>Desserts</h2>
+        <p>A sweet, fragrant close to the meal.</p>
+      </div>
+      <ul>
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-pannacotta">
+            <span class="dish-main">
+              <span class="item">Orange Blossom Pannacotta</span>
+              <span class="desc">Silky cream scented with orange blossom and honey.</span>
+            </span>
+            <span class="dish-right"><span class="price">$8</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-pannacotta">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Orange Blossom Pannacotta" loading="lazy"
+                   src="images/orange-blossom-pannacotta.jpg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Cream</li><li>Orange blossom</li><li>Honey</li><li>Vanilla</li><li>Gelatine</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-briwat">
+            <span class="dish-main">
+              <span class="item">Almond Briwat</span>
+              <span class="desc">Golden pastry with almond paste and a touch of cinnamon.</span>
+            </span>
+            <span class="dish-right"><span class="price">$7</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-briwat">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Almond Briwat" loading="lazy"
+                   src="images/almond-briwat.jpeg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Almond paste</li><li>Filo</li><li>Cinnamon</li><li>Honey</li><li>Orange blossom</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="dish">
+          <button class="dish-head" aria-expanded="false" aria-controls="d-sorbet">
+            <span class="dish-main">
+              <span class="item">Mint Tea Sorbet</span>
+              <span class="desc">Refreshing sorbet made from fresh Moroccan mint tea.</span>
+            </span>
+            <span class="dish-right"><span class="price">$7</span><span class="chev" aria-hidden="true">&#9662;</span></span>
+          </button>
+          <div class="dish-panel" id="d-sorbet">
+            <div class="dish-panel-inner">
+              <img class="dish-img" alt="Mint Tea Sorbet" loading="lazy"
+                   src="images/mint-tea-sorbet.jpeg">
+              <div class="dish-info">
+                <h4>Ingredients</h4>
+                <ul class="ingredients">
+                  <li>Fresh mint</li><li>Green tea</li><li>Sugar</li><li>Lemon</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand" href="#home">Maison <span>Saffron</span></a>
+        <p>Honest, seasonal cooking served in the heart of the city since 2012.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Opening hours</h3>
+        <ul class="footer-list">
+          <li><span>Mon — Thu</span><span>12:00 — 22:00</span></li>
+          <li><span>Fri — Sat</span><span>12:00 — 23:30</span></li>
+          <li><span>Sunday</span><span>12:00 — 21:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit us</h3>
+        <ul class="footer-list">
+          <li>14 Rue des Oliviers</li>
+          <li>Marrakech, Morocco</li>
+          <li><a href="tel:+212600000000">+212 600 000 000</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Stay in touch</h3>
+        <ul class="footer-list social">
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="contact.html">Reservations</a></li>
+          <li><a href="contact.html">Private events</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Maison Saffron. All rights reserved.</p>
+      <a class="back-top" href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Maison Saffron</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("ms-theme");
+      if (saved) document.documentElement.setAttribute("data-theme", saved);
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar" id="home">
+    <nav class="navbar">
+      <a class="brand" href="index.html">Maison <span>Saffron</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#appetizers">Appetizers</a></li>
+        <li><a href="index.html#mains">Main Courses</a></li>
+        <li><a href="index.html#desserts">Desserts</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">&#9790;</button></li>
+        <li><a href="index.html" class="nav-btn">View menu</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="masthead">
+    <p class="eyebrow">We'd love to hear from you</p>
+    <h1>Contact &amp; Reservations</h1>
+    <p class="tagline">Book a table, plan an event, or simply say hello.</p>
+  </section>
+
+  <main class="contact-wrap">
+    <form class="contact-form" action="#" method="post">
+      <div class="field-row">
+        <p class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </p>
+        <p class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </p>
+      </div>
+
+      <div class="field-row">
+        <p class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date">
+        </p>
+        <p class="field">
+          <label for="guests">Guests</label>
+          <select id="guests" name="guests">
+            <option value="2">2 people</option>
+            <option value="3">3 people</option>
+            <option value="4">4 people</option>
+            <option value="6">5 — 6 people</option>
+            <option value="large">7 or more</option>
+          </select>
+        </p>
+      </div>
+
+      <p class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us about your reservation or request"></textarea>
+      </p>
+
+      <button type="submit" class="submit-btn">Send request</button>
+    </form>
+
+    <aside class="info-card">
+      <h2>Find us</h2>
+      <ul class="info-list">
+        <li>
+          <span class="info-label">Address</span>
+          14 Rue des Oliviers, Marrakech, Morocco
+        </li>
+        <li>
+          <span class="info-label">Phone</span>
+          <a href="tel:+212600000000">+212 600 000 000</a>
+        </li>
+        <li>
+          <span class="info-label">Email</span>
+          <a href="mailto:hello@maisonsaffron.com">hello@maisonsaffron.com</a>
+        </li>
+      </ul>
+
+      <h2>Opening hours</h2>
+      <ul class="info-list">
+        <li><span>Mon — Thu</span><span>12:00 — 22:00</span></li>
+        <li><span>Fri — Sat</span><span>12:00 — 23:30</span></li>
+        <li><span>Sunday</span><span>12:00 — 21:00</span></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a class="brand" href="index.html">Maison <span>Saffron</span></a>
+        <p>Honest, seasonal cooking served in the heart of the city since 2012.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Opening hours</h3>
+        <ul class="footer-list">
+          <li><span>Mon — Thu</span><span>12:00 — 22:00</span></li>
+          <li><span>Fri — Sat</span><span>12:00 — 23:30</span></li>
+          <li><span>Sunday</span><span>12:00 — 21:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit us</h3>
+        <ul class="footer-list">
+          <li>14 Rue des Oliviers</li>
+          <li>Marrakech, Morocco</li>
+          <li><a href="tel:+212600000000">+212 600 000 000</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Stay in touch</h3>
+        <ul class="footer-list social">
+          <li><a href="index.html">Our menu</a></li>
+          <li><a href="contact.html">Reservations</a></li>
+          <li><a href="contact.html">Private events</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Maison Saffron. All rights reserved.</p>
+      <a class="back-top" href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
